@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="500" viewBox="0 0 1040 500">
+<rect width="100%" height="100%" fill="#F8FAFC"/>
+<text x="520.0" y="34.0" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="middle">Figure 18. Age composition of London workers by residence status</text>
+<text x="520.0" y="59.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52616B" text-anchor="middle">2011 Census age bands; 16-24 and 25-34 differ from the main migration analysis</text>
+<rect x="120.0" y="95.0" width="12" height="12" rx="2" fill="#0F766E"/>
+<text x="137.0" y="105.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="start">16-24</text>
+<rect x="250.0" y="95.0" width="12" height="12" rx="2" fill="#2563EB"/>
+<text x="267.0" y="105.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="start">25-34</text>
+<rect x="380.0" y="95.0" width="12" height="12" rx="2" fill="#D97706"/>
+<text x="397.0" y="105.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="start">35-49</text>
+<rect x="510.0" y="95.0" width="12" height="12" rx="2" fill="#C2410C"/>
+<text x="527.0" y="105.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="start">50-64</text>
+<rect x="640.0" y="95.0" width="12" height="12" rx="2" fill="#7C3AED"/>
+<text x="657.0" y="105.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="start">65-74</text>
+<rect x="770.0" y="95.0" width="12" height="12" rx="2" fill="#64748B"/>
+<text x="787.0" y="105.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="start">75+</text>
+<text x="152.0" y="173.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1F2933" text-anchor="end">Lives in London</text>
+<text x="152.0" y="192.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="end">3,734,844 workers</text>
+<rect x="170" y="148" width="730" height="58" fill="#FFFFFF" stroke="#E2E8F0"/>
+<rect x="170.0" y="148" width="79.6" height="58" fill="#0F766E"/>
+<text x="209.8" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">11%</text>
+<rect x="249.6" y="148" width="234.1" height="58" fill="#2563EB"/>
+<text x="366.6" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">32%</text>
+<rect x="483.7" y="148" width="254.9" height="58" fill="#D97706"/>
+<text x="611.1" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">35%</text>
+<rect x="738.5" y="148" width="140.1" height="58" fill="#C2410C"/>
+<text x="808.6" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">19%</text>
+<rect x="878.6" y="148" width="17.2" height="58" fill="#7C3AED"/>
+<rect x="895.8" y="148" width="4.2" height="58" fill="#64748B"/>
+<text x="152.0" y="287.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1F2933" text-anchor="end">Lives outside London</text>
+<text x="152.0" y="306.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="end">793,455 workers</text>
+<rect x="170" y="262" width="730" height="58" fill="#FFFFFF" stroke="#E2E8F0"/>
+<rect x="170.0" y="262" width="57.5" height="58" fill="#0F766E"/>
+<text x="198.8" y="299.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">8%</text>
+<rect x="227.5" y="262" width="171.3" height="58" fill="#2563EB"/>
+<text x="313.2" y="299.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">23%</text>
+<rect x="398.9" y="262" width="317.7" height="58" fill="#D97706"/>
+<text x="557.7" y="299.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">44%</text>
+<rect x="716.6" y="262" width="167.4" height="58" fill="#C2410C"/>
+<text x="800.3" y="299.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">23%</text>
+<rect x="884.0" y="262" width="13.6" height="58" fill="#7C3AED"/>
+<rect x="897.6" y="262" width="2.4" height="58" fill="#64748B"/>
+<text x="170.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616B" text-anchor="start">Descriptive context only; the comparison does not identify a migration mechanism.</text>
+<text x="1006.0" y="460.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="end">Source: 2011 Census Origin-Destination, Characteristics of Commuters workbook</text>
+</svg>

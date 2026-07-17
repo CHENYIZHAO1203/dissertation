@@ -1,0 +1,34 @@
+﻿borough_code,borough_name,inner_outer,main_sample
+E09000001,City of London,Inner London,False
+E09000002,Barking and Dagenham,Outer London,True
+E09000003,Barnet,Outer London,True
+E09000004,Bexley,Outer London,True
+E09000005,Brent,Outer London,True
+E09000006,Bromley,Outer London,True
+E09000007,Camden,Inner London,True
+E09000008,Croydon,Outer London,True
+E09000009,Ealing,Outer London,True
+E09000010,Enfield,Outer London,True
+E09000011,Greenwich,Outer London,True
+E09000012,Hackney,Inner London,True
+E09000013,Hammersmith and Fulham,Inner London,True
+E09000014,Haringey,Inner London,True
+E09000015,Harrow,Outer London,True
+E09000016,Havering,Outer London,True
+E09000017,Hillingdon,Outer London,True
+E09000018,Hounslow,Outer London,True
+E09000019,Islington,Inner London,True
+E09000020,Kensington and Chelsea,Inner London,True
+E09000021,Kingston upon Thames,Outer London,True
+E09000022,Lambeth,Inner London,True
+E09000023,Lewisham,Inner London,True
+E09000024,Merton,Outer London,True
+E09000025,Newham,Inner London,True
+E09000026,Redbridge,Outer London,True
+E09000027,Richmond upon Thames,Outer London,True
+E09000028,Southwark,Inner London,True
+E09000029,Sutton,Outer London,True
+E09000030,Tower Hamlets,Inner London,True
+E09000031,Waltham Forest,Outer London,True
+E09000032,Wandsworth,Inner London,True
+E09000033,Westminster,Inner London,True
