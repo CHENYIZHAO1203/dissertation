@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="670" viewBox="0 0 1040 670">
+<rect width="100%" height="100%" fill="#F8FAFC"/>
+<text x="520.0" y="34.0" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#1F2933" text-anchor="middle">Figure 19. Average commuting distance by age group</text>
+<text x="520.0" y="59.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52616B" text-anchor="middle">London workers in the 2011 Census commuting workbook; age bands differ from the main analysis</text>
+<rect x="90" y="122" width="908" height="443" fill="#FFFFFF" stroke="#E2E8F0"/>
+<line x1="90" y1="565.0" x2="998" y2="565.0" stroke="#E2E8F0"/>
+<text x="80.0" y="569.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="end">0</text>
+<line x1="90" y1="466.6" x2="998" y2="466.6" stroke="#E2E8F0"/>
+<text x="80.0" y="470.6" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="end">4</text>
+<line x1="90" y1="368.1" x2="998" y2="368.1" stroke="#E2E8F0"/>
+<text x="80.0" y="372.1" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="end">8</text>
+<line x1="90" y1="269.7" x2="998" y2="269.7" stroke="#E2E8F0"/>
+<text x="80.0" y="273.7" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="end">12</text>
+<line x1="90" y1="171.2" x2="998" y2="171.2" stroke="#E2E8F0"/>
+<text x="80.0" y="175.2" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="end">16</text>
+<line x1="90" y1="122.0" x2="998" y2="122.0" stroke="#E2E8F0"/>
+<text x="80.0" y="126.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="end">18</text>
+<rect x="126.7" y="234.1" width="78.0" height="330.9" fill="#0F766E"/>
+<text x="165.7" y="226.1" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1F2933" text-anchor="middle">13.4</text>
+<text x="165.7" y="590.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616B" text-anchor="middle">16-24</text>
+<rect x="278.0" y="251.5" width="78.0" height="313.5" fill="#2563EB"/>
+<text x="317.0" y="243.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1F2933" text-anchor="middle">12.7</text>
+<text x="317.0" y="590.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616B" text-anchor="middle">25-34</text>
+<rect x="429.3" y="162.1" width="78.0" height="402.9" fill="#D97706"/>
+<text x="468.3" y="154.1" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1F2933" text-anchor="middle">16.4</text>
+<text x="468.3" y="590.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616B" text-anchor="middle">35-49</text>
+<rect x="580.7" y="183.2" width="78.0" height="381.8" fill="#C2410C"/>
+<text x="619.7" y="175.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1F2933" text-anchor="middle">15.5</text>
+<text x="619.7" y="590.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616B" text-anchor="middle">50-64</text>
+<rect x="732.0" y="286.9" width="78.0" height="278.1" fill="#7C3AED"/>
+<text x="771.0" y="278.9" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1F2933" text-anchor="middle">11.3</text>
+<text x="771.0" y="590.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616B" text-anchor="middle">65-74</text>
+<rect x="883.3" y="333.0" width="78.0" height="232.0" fill="#64748B"/>
+<text x="922.3" y="325.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1F2933" text-anchor="middle">9.4</text>
+<text x="922.3" y="590.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616B" text-anchor="middle">75+</text>
+<text x="22.0" y="343.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#52616B" text-anchor="middle" transform="rotate(-90 22 343.5)">Average distance, km</text>
+<text x="998.0" y="640.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#52616B" text-anchor="end">Source: 2011 Census Origin-Destination, Average Distance Travelled workbook</text>
+</svg>
